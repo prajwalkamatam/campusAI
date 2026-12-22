@@ -1,0 +1,23 @@
+# CampusRule AI — Tasks
+
+- [x] Phase 0: Environment setup, skills installation, `AGENTS.md`, `DESIGN.md`, `SKILLS_REPORT.md`
+- [x] Phase 1: Backend Core & Hybrid RAG Pipeline
+  - [x] Python venv & dependencies (`fastapi[standard]`, `pypdf`, `rank-bm25`, `numpy`, `httpx`, `pytest`)
+  - [x] SQLite database layer (`backend/app/db.py`)
+  - [x] Sample multi-page academic handbook PDF (`backend/app/rag/sample_pdf.py`)
+  - [x] PDF ingestion & semantic chunker (`backend/app/rag/ingestion.py`)
+  - [x] Hybrid BM25 + semantic retriever & reranker (`backend/app/rag/retriever.py`)
+  - [x] Grounded answer synthesizer & citation validator (`backend/app/rag/generator.py`)
+  - [x] FastAPI endpoints & CORS (`backend/app/main.py`)
+  - [x] Backend `pytest` verification
+- [x] Phase 2: Frontend Workspace & Design System
+  - [x] Scaffold Vite + React + TypeScript + Tailwind CSS v4 + Lucide + Motion + `pdfjs-dist` + `react-markdown`
+  - [x] Configure `DESIGN.md` typography & color tokens + dark/light mode
+  - [x] Collapsible navigation sidebar (documents + conversations + upload + theme toggle)
+  - [x] Chat pane (markdown/tables, interactive citation chips, skeletons, empty states)
+- [x] Phase 3: Resizable PDF.js Evidence Panel
+  - [x] PDF.js worker + high-DPI canvas + text layer + page/zoom controls
+  - [x] Resizable splitter + citation chip click -> page jump & passage highlight
+- [x] Phase 4: End-to-End Browser Verification & Deliverables
+  - [x] Playwright E2E browser test & screenshot inspection
+  - [x] Final `PROGRESS.md` & `README.md` update

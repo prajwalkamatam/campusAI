@@ -1,0 +1,1 @@
+"""CampusRule AI backend package."""
